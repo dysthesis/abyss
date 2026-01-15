@@ -1,0 +1,10 @@
+[package]
+name = "abyss-cli"
+version.workspace = true
+edition.workspace = true
+publish = false
+
+[dependencies]
+abyss-common = { path = "../abyss-common" }
+abyss-workspace-hack = { version = "0.1", path = "../abyss-workspace-hack" }
+tokio = { version = "1", features = ["rt-multi-thread", "macros"] }
